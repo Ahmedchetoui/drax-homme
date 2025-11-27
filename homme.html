@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DRAX HOMME</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+          'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+        direction: rtl;
+        background: #ffffff;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      .container {
+        text-align: center;
+        max-width: 450px;
+        width: 100%;
+        background: #ffffff;
+        padding: 60px 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+      }
+
+      .logo-section {
+        margin-bottom: 40px;
+        animation: fadeIn 0.8s ease-out;
+      }
+
+      .brand-name {
+        font-size: 42px;
+        font-weight: 800;
+        color: #1a1a1a;
+        letter-spacing: 2px;
+        margin-bottom: 8px;
+      }
+
+      .tagline {
+        font-size: 13px;
+        color: #999;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        font-weight: 500;
+      }
+
+      .divider {
+        width: 50px;
+        height: 2px;
+        background: #1a1a1a;
+        margin: 20px auto 0;
+        border-radius: 1px;
+      }
+
+      .title {
+        font-size: 22px;
+        color: #333333;
+        margin-bottom: 35px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        margin-top: 30px;
+      }
+
+      .platforms {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .platform-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 18px 24px;
+        text-decoration: none;
+        font-size: 17px;
+        font-weight: 600;
+        border-radius: 10px;
+        color: #ffffff;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border: 1.5px solid transparent;
+        cursor: pointer;
+        transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+      }
+
+      .platform-link::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.2),
+          transparent
+        );
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .platform-link:hover {
+        background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+        transform: translateY(-4px);
+        box-shadow: 0 12px 30px rgba(102, 126, 234, 0.6);
+      }
+
+      .platform-link:hover::after {
+        opacity: 1;
+      }
+
+      .platform-link:active {
+        transform: translateY(-1px) scale(0.98);
+        box-shadow: 0 4px 12px rgba(102, 126, 234, 0.5);
+      }
+
+      .platform-icon {
+        font-size: 20px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .platform-text {
+        position: relative;
+        z-index: 1;
+      }
+
+      footer {
+        margin-top: 40px;
+        color: #bbbbbb;
+        font-size: 11px;
+        letter-spacing: 0.5px;
+        font-weight: 500;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(-15px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 600px) {
+        .container {
+          padding: 50px 30px;
+        }
+
+        .brand-name {
+          font-size: 36px;
+        }
+
+        .title {
+          font-size: 20px;
+          margin-bottom: 30px;
+        }
+
+        .platform-link {
+          padding: 16px 20px;
+          font-size: 16px;
+        }
+
+        .platform-icon {
+          font-size: 18px;
+        }
+      }
+
+      @media (max-width: 400px) {
+        .container {
+          padding: 40px 20px;
+        }
+
+        .brand-name {
+          font-size: 32px;
+        }
+
+        .platform-link {
+          padding: 15px 18px;
+          font-size: 15px;
+          gap: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo-section">
+        <div class="brand-name">DRAX HOMME</div>
+        <div class="divider"></div>
+        <div class="tagline">Suivez-nous</div>
+      </div>
+
+      <div class="title">اختر المنصّة</div>
+
+      <div class="platforms">
+        <a
+          href="https://www.facebook.com/people/DRAX-HOMME/100094225877452/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="platform-link"
+        >
+          <i class="fab fa-facebook-f platform-icon"></i>
+          <span class="platform-text">Facebook</span>
+        </a>
+        <a
+          href="https://www.instagram.com/drax_homme/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="platform-link"
+        >
+          <i class="fab fa-instagram platform-icon"></i>
+          <span class="platform-text">Instagram</span>
+        </a>
+      </div>
+
+      <footer></footer>
+    </div>
+  </body>
+</html>
